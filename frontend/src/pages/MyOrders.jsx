@@ -4,9 +4,9 @@ import React from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { GrLinkPrevious } from "react-icons/gr";
 import { useEffect } from "react";
-import UserOrderCard from "../components/userOrderCard";
+import UserOrderCard from "../components/UserOrderCard";
 import { useNavigate } from "react-router-dom";
-import OwnerOrderCard from "../components/ownerOrderCard";
+import OwnerOrderCard from "../components/OwnerOrderCard";
 import { setMyOrders, updateRealtimeOrderStatus } from "../redux/userSlice";
 
 const MyOrders = () => {
