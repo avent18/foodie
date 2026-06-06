@@ -29,7 +29,7 @@ import { setSocket } from './redux/userSlice'
 
 
 
-export const serverUrl = "http://localhost:5000";
+export const serverUrl = "https://foodie-pa5p.onrender.com";
 
 export const socket = io("http://localhost:5000");
 
